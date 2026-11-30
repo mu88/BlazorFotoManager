@@ -26,11 +26,11 @@ jobs:
         run: dotnet tool restore
 
       - name: Run mutation testing
+        working-directory: FotoManagerLogic
         run: |
           dotnet stryker \
-            --dashboard-api-key "${{ secrets.STRYKER_DASHBOARD_API_KEY }}" \
             --version "${{ github.ref_name }}" \
-            --config-file stryker-config.json \
+            --config-file ../stryker-config.json \
             --output ${{ runner.temp }}/Stryker/
 
       - name: Archive mutation testing results

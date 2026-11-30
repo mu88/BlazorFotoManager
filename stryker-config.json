@@ -1,17 +1,14 @@
 {
   "stryker-config": {
-    "project": "FotoManagerLogic/FotoManagerLogic.csproj",
+    "project": "FotoManagerLogic.csproj",
     "test-projects": [
-      "Tests/Tests.csproj"
+      "../Tests/Tests.csproj"
     ],
     "reporters": [
       "html",
       "progress",
-      "dashboard"
+      "json"
     ],
-    "project-info": {
-      "name": "github.com/mu88/BlazorFotoManager"
-    },
     "thresholds": {
       "break": 1
     }
