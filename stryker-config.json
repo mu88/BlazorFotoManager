@@ -10,7 +10,9 @@
       "json"
     ],
     "thresholds": {
-      "break": 1
+      "high": 100,
+      "low": 100,
+      "break": 100
     }
   }
 }
